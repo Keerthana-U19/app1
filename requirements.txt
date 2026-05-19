@@ -1,0 +1,9 @@
+streamlit
+os
+dotenv
+chatGroq
+chatpromptTemplate
+chatmessageHistory
+messageplaceholder
+Runnablewithmessage
+pandas
